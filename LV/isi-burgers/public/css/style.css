@@ -1,0 +1,125 @@
+/* Supprime les marges par défaut */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+.navbar {
+    background-color: #000000; /* fond noir */
+    margin-bottom: 0;          /* supprime la marge sous la navbar */
+}
+.navbar .nav-link {
+    color: #000000;            /* texte blanc pour contraster avec le noir */
+}
+.navbar .nav-link:hover {
+    color: #ff6600;            /* couleur au survol (orange) */
+}
+.navbar .navbar-brand {
+    color: #000000;            /* logo en blanc */
+}
+
+#carouselExampleAutoplaying img {
+    width: 100%;
+    height: 400px; /* ajuste la hauteur si tu veux */
+    object-fit: cover;
+}
+
+/* style.css */
+body {
+    background-color: #0f172a;
+    color: white;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+.card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    color: white;
+    border-radius: 15px;
+}
+
+.btn-orange {
+    background-color: #ea580c;
+    color: white;
+    border-radius: 50px;
+}
+
+.btn-orange:hover {
+    background-color: #c2410c;
+    color: white;
+}
+
+.price-tag {
+    color: #fb923c;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Footer */
+footer {
+    background-color: #000000; /* noir */
+    color: #ffffff;            /* texte blanc */
+    padding: 30px 0;
+    margin-top: auto;          /* pousse le footer en bas */
+}
+
+footer a {
+    color: #fb923c;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.social-icons a {
+    font-size: 1.2rem;
+    margin: 0 10px;
+    color: #ffffff;
+}
+
+.social-icons a:hover {
+    color: #fb923c;
+}
+
+
+
+
+#chatbot-button{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:60px;
+    height:60px;
+    background:#ff6600;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    cursor:pointer;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+#chatbot-window{
+    position:fixed;
+    bottom:90px;
+    right:20px;
+    width:300px;
+    height:350px;
+    background:white;
+    border-radius:10px;
+    border:1px solid #ddd;
+    display:none;
+    flex-direction:column;
+    padding:10px;
+}
+
+#messages{
+    height:250px;
+    overflow:auto;
+}
